@@ -9,7 +9,8 @@ Welcome to the DataProfiler wiki! This is your comprehensive guide to using Data
 - **[Database Connectors](Database-Connectors)** - Direct database profiling for PostgreSQL, MySQL, SQLite, and DuckDB
 
 ### Advanced Features
-- **[Apache Arrow Integration](Apache-Arrow-Integration)** - High-performance columnar processing with 13x speedup for large datasets
+- **[Apache Arrow Integration](Apache-Arrow-Integration)** - High-performance columnar processing with 20x memory efficiency for large datasets
+- **[Performance Guide](Performance-Guide)** - Comprehensive performance analysis, benchmarks, and optimization tips
 
 ## 🚀 Quick Links
 
