@@ -7,7 +7,7 @@ Welcome to the DataProfiler wiki! This is your comprehensive guide to using Data
 ### Getting Started
 - **[Python Bindings](Python-Bindings)** - Complete guide to using DataProfiler from Python with API reference and integration examples
 - **[Database Connectors](Database-Connectors)** - Direct database profiling for PostgreSQL, MySQL, SQLite, and DuckDB
-- **[CLI Guide](CLI Usage Guide)** - General usage guide to dataprof CLI commands and functionalities
+- **[CLI Guide](CLI-Usage-Guide)** - General usage guide to dataprof CLI commands and functionalities
 
 ### Advanced Features
 - **[Apache Arrow Integration](Apache-Arrow-Integration)** - High-performance columnar processing with 20x memory efficiency for large datasets
