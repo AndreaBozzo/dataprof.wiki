@@ -2,7 +2,7 @@
 
 Complete guide to DataProf's machine learning readiness assessment and ecosystem integration features.
 
-## 🤖 ML Readiness Assessment
+## ML Readiness Assessment
 
 DataProf provides comprehensive ML readiness assessment to help you prepare datasets for machine learning workflows.
 
