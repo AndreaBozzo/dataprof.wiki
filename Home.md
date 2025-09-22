@@ -16,6 +16,7 @@ Welcome to the DataProfiler wiki! This is your comprehensive guide to using Data
 ### Advanced Features
 - **[Apache Arrow Integration](Apache-Arrow-Integration)** - High-performance columnar processing with 20x memory efficiency for large datasets
 - **[Performance Guide](Performance-Guide)** - Comprehensive performance analysis, benchmarks, and optimization tips
+- **[Benchmarking](dataprof-Benchmarking-System)** - Newly dataprof benchmarking system explained and planned features
 
 ## 🚀 Quick Links
 
