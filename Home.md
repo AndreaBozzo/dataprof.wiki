@@ -1,4 +1,4 @@
-# DataProfiler Wiki
+# dataprof Wiki
 
 Welcome to the DataProfiler wiki! This is your comprehensive guide to using DataProfiler for fast, efficient data profiling and quality assessment.
 
