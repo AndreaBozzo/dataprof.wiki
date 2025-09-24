@@ -1,6 +1,8 @@
 # dataprof Wiki
 
-Welcome to the DataProfiler wiki! This is your comprehensive guide to using DataProfiler for fast, efficient data profiling and quality assessment.
+Welcome to the dataprof Wiki! This is your comprehensive guide to using dataprof for fast, efficient data profiling and quality assessment, written by your friendly neighborhood Maintainer, Andrea.
+
+I really hope you enjoy your stay here, using dataprof!
 
 ## 🚀 Quick Links
 
