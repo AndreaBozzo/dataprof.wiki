@@ -2,6 +2,12 @@
 
 Welcome to the DataProfiler wiki! This is your comprehensive guide to using DataProfiler for fast, efficient data profiling and quality assessment.
 
+## 🚀 Quick Links
+
+- **[Main Repository](https://github.com/AndreaBozzo/dataprof)** - Source code and releases
+- **[Issues](https://github.com/AndreaBozzo/dataprof/issues)** - Bug reports and feature requests
+- **[Releases](https://github.com/AndreaBozzo/dataprof/releases)** - Download latest version
+
 ## 📚 Documentation Pages
 
 ### Getting Started
@@ -17,12 +23,6 @@ Welcome to the DataProfiler wiki! This is your comprehensive guide to using Data
 - **[Apache Arrow Integration](Apache-Arrow-Integration)** - High-performance columnar processing with 20x memory efficiency for large datasets
 - **[Performance Guide](Performance-Guide)** - Comprehensive performance analysis, benchmarks, and optimization tips
 - **[Benchmarking](dataprof-Benchmarking-System)** - Newly dataprof benchmarking system explained and planned features
-
-## 🚀 Quick Links
-
-- **[Main Repository](https://github.com/AndreaBozzo/dataprof)** - Source code and releases
-- **[Issues](https://github.com/AndreaBozzo/dataprof/issues)** - Bug reports and feature requests  
-- **[Releases](https://github.com/AndreaBozzo/dataprof/releases)** - Download latest version
 
 ## 📖 Development & Contribution
 
